@@ -317,10 +317,9 @@ Avoid short language strings for words such as 'and', 'to' and so on. There aren
 ## Template Files
 
 Use the **gallery** plugin as your reference. 
-Avoid code, especially functions, inside template files.
-eg.
+Avoid code, especially functions, inside template files. You may load a template file in the following way: 
     
-    $template 	= e107::getTemplate('gallery');	
+    $template 	= e107::getTemplate('gallery');	// loads e107_plugins/gallery/templates/gallery_template.php
     
 
 
