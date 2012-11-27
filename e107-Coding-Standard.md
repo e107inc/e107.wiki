@@ -76,7 +76,8 @@ Always use e107's form handler for form elements in the front-end.
     $frm    = e107::getForm();
     $frm->select($name,$value);
     $frm->checkbox($name,$value,$checked);	
-    $frm->selectbox($name,$array,$currentValue); // full SELECT tag with OPTIONs.      
+    $frm->selectbox($name,$array,$currentValue); // full SELECT tag with OPTIONs.  
+    $frm->admin_button($name, $value, $action, $label);    
     
 ### Globals
 Avoid the use of global variables, especially as an alternative to parameter passing. (We'll always need some globals - but the less there are, the smaller the chance of a clash). In v2.0 use the e107::getxxx syntax to get pointers to 'global' functions and objects like $sql, $tp
