@@ -334,7 +334,7 @@ Avoid code, especially functions, inside template files. You may load a template
     
 
 
-## Html
+## HTML
 e107 v2+ uses the HTML5 standard. Be sure to validate the HTML output of your code.
 Many of us use the Firefox addon: http://users.skynet.be/mgueury/mozilla/ 
 
