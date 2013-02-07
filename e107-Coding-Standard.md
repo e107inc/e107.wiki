@@ -299,7 +299,7 @@ To load a language file from the current theme's directory:
 
 To load a language file from a plugin folder:
       
-      e107::lan('gallery'); // loads e107_plugins/gallery/languagues/English.php (when English is selected)
+      e107::lan('gallery'); // loads e107_plugins/gallery/languages/English.php (when English is selected)
 
 Avoid duplicating terms, particularly in the admin area. If coding for admin, always search lan_admin.php and the lan_xxxx.php of the specific page you are working on for existing LANs which may match what you need translated. Avoid using HTML or Urls inside LAN definitions.
 
