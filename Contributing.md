@@ -50,9 +50,10 @@ Note that during the approval process discussion might take place and additional
 
 **Try it, and let us know if you have any questions!**
 
+
 ### Open Issues
 
-Use one of the following in your comments when committing fixes to issues.  
+Use one of the following in your comments when committing fixes to issues to reference an issue number.   
     
     fixes #xxx
     fixed #xxx
