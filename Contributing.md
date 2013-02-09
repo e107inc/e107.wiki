@@ -60,3 +60,5 @@ Use one of the following in your comments when committing fixes to issues.
     closes #xxx
     close #xxx
     closed #xxx
+
+#xxx represents the issue number in the issue tracker, here on Github: https://github.com/e107inc/e107/issues
