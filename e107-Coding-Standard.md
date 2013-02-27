@@ -89,7 +89,7 @@ Avoid the use of global variables, especially as an alternative to parameter pas
     $tp     = e107::getParser(); // text/template parsing class
     $ns     = e107::getRender(); // rendering class. 
     $fl     = e107::getFile();  // file handling class. 
-    $mes    = e107::getMessage(); // message handling (addSucces/addError)
+    $mes    = e107::getMessage(); // message handling 
 
 ### Functions and Classes
 Routines are to be documented at both file and function level using phpDoc syntax. Where appropriate create supplementary pages of general documentation, and document individual variables.
