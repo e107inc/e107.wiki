@@ -9,19 +9,20 @@ As a quick reference:
 **<table class='fborder'** should become **<table class='table fborder'**
 
 ## Admin-Area
-The admin area of v2.x uses a special new admin handler. (admin-ui) 
+The admin area of v2.x uses a special new admin handler (admin-ui). 
+
 In v2.x under 'Plugin Manager' you will find something called 'Plugin Builder'.
 It allows you to select your e107 _sql file from your plugin folder and will generate most of the new code for the admin-area of your plugin. It will also generate the new plugin.xml meta-file, which is used during installation of your plugin. 
 
 The advantages of using the new admin system are numerous - including, but not limited to: 
-* No need to code in the HTML or the processing of inserting, updating or deleting within the database. 
+* No need to code in the HTML or the process of reading or writing to your database. 
 * Consistent interface with the rest of admin
-* Column-view selection
-* Simple Media-manager integration
+* Users can select which fields from your db table they wish to view - based on your predefined list. 
+* Media-Manager is integrated into the system. 
 * Easily add drag and drop sorting/re-odering to your plugin. 
 * Easily add batch delete, copy, featurebox creation, sitelink creation, userclass modification, etc. etc. 
-* Easily add inline editing
-* Easily add tabs
+* Easily add inline editing to your data. 
+* Easily add tabs to keep your plugin's admin-area well organized. 
 
 
 
