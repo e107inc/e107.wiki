@@ -1,0 +1,28 @@
+Plugins developed for v1.x of e107 will continue to work on v2.x. 
+However, to get the most out of v2.x, we suggest the following changes be made to bring your plugin up to the new v2.x standards. 
+
+## Front-end
+e107 v2.x follows the [bootstrap standard](http://twitter.github.com/bootstrap/base-css.html) for css. 
+As a quick reference: 
+
+**class='button'** should become **class='btn button'**
+**<table class='fborder'** should become **<table class='table fborder'**
+
+## Admin-Area
+The admin area of v2.x uses a special new admin handler. (admin-ui) 
+In v2.x under 'Plugin Manager' you will find something called 'Plugin Builder'.
+It allows you to select your e107 _sql file from your plugin folder and will generate most of the new code for the admin-area of your plugin. It will also generate the new plugin.xml meta-file, which is used during installation of your plugin. 
+
+The advantages of using the new admin system are numerous - including, but not limited to: 
+* No need to code in the HTML or the processing of inserting, updating or deleting within the database. 
+* Consistent interface with the rest of admin
+* Column-view selection
+* Simple Media-manager integration
+* Easily add drag and drop sorting/re-odering to your plugin. 
+* Easily add batch delete, copy, featurebox creation, sitelink creation, userclass modification, etc. etc. 
+* Easily add inline editing
+* Easily add tabs
+
+
+
+
