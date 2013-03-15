@@ -9,4 +9,5 @@ Welcome to the e107 wiki!
 
 ## Development Guide
 * [Preparing your v1.x plugins for v2.x](https://github.com/e107inc/e107/wiki/Preparing-your-v1.x-plugins-for-v2.x)
+* [Preparing your v1.x themes for v2.x](https://github.com/e107inc/e107/wiki/Preparing-your-v1.x-themes-for-v2.x)
 
