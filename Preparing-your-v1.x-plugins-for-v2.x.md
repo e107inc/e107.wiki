@@ -7,6 +7,7 @@ e107 v2.x follows the [bootstrap standard](http://twitter.github.com/bootstrap/b
 As a quick reference: 
 * **<input class='button'** should become **<input class='btn button'**
 * **<table class='fborder'** should become **<table class='table fborder'**
+* In your tables which use the class 'fcaption' on table cells, change the <td> to <th>
 
 ### Templates
 e107 v2.x uses a new template loading system. 
