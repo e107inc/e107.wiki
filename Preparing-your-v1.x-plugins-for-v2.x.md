@@ -2,12 +2,12 @@ Plugins developed for v1.x of e107 will continue to work on v2.x.
 However, to get the most out of v2.x, we suggest the following changes be made to bring your plugin up to the new v2.x standards. 
 
 ## Front-end
-### CSS
+### HTML & Css
 e107 v2.x follows the [bootstrap standard](http://twitter.github.com/bootstrap/base-css.html) for css. 
 As a quick reference: 
 * **<input class='button'** should become **<input class='btn button'**
 * **<table class='fborder'** should become **<table class='table fborder'**
-* In your tables which use the class 'fcaption' on table cells, change the <td> to <th>
+* Html `<table>` which use the class 'fcaption' on `<td>`, change the `<td>` to `<th>`
 
 ### Templates
 e107 v2.x uses a new template loading system. 
