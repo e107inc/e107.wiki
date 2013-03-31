@@ -14,7 +14,7 @@ However, to get the most out of v2.x, we suggest the following changes be made t
 
 * If you have used index.php in your **$CUSTOMPAGES** list, use **FRONTPAGE** instead (see above)
 * The function **theme_head()** has been deprecated. Instead, use either e107::css() or e107::js() to include what you require in the header. (see bootstrap or other new core theme for examples)
-* Shortcodes need to be set to UPPERCASE in all occurrences in your theme.php file. ($register[] and everywhere else in theme.php)
+* **Shortcodes** need to be set to **UPPERCASE** in all occurrences in your theme.php file. ($register[] and everywhere else in theme.php)
 
 
 
