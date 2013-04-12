@@ -6,6 +6,16 @@ Welcome to the e107 wiki!
 ## Setup Guide
 
 ## User Guide
+### Settings
+* [Cache](https://github.com/e107inc/e107/wiki/user/settings/Cache)
+* [Emoticons](https://github.com/e107inc/e107/wiki/user/settings/Emoticons)
+### Users
+
+### Content
+
+### Manage
+
+### Tools
 
 ## Development Guide
 * [Preparing your v1.x plugins for v2.x](https://github.com/e107inc/e107/wiki/Preparing-your-v1.x-plugins-for-v2.x)
