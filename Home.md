@@ -3,10 +3,10 @@ Welcome to the e107 wiki!
 * [Using Git/Github](https://github.com/e107inc/e107/wiki/Contributing)
 * [Coding Standards](https://github.com/e107inc/e107/wiki/e107-Coding-Standard) 
 
-## [Setup Guide](wiki/Setup-Guide)
+## [Setup Guide](https://github.com/e107inc/e107/wiki/Setup-Guide)
 
-## [User Guide](wiki/User-Guide)
+## [User Guide](https://github.com/e107inc/e107/wiki/User-Guide)
 
-## [Development Guide](wiki/Development-Guide)
+## [Development Guide](https://github.com/e107inc/e107/wiki/Development-Guide)
 
 
