@@ -7,8 +7,8 @@ Welcome to the e107 wiki!
 
 ## User Guide
 ### Settings
-* [Cache](https://github.com/e107inc/e107/wiki/user/settings/Cache)
-* [Emoticons](https://github.com/e107inc/e107/wiki/user/settings/Emoticons)
+* [Cache](./user/settings/Cache.md)
+* [Emoticons](./user/settings/Emoticons.md)
 ### Users
 
 ### Content
