@@ -1,5 +1,5 @@
-* [Setup Guide](wiki/Setup-Guide)
+* [Setup Guide](Setup-Guide)
 
-* [User Guide](wiki/User-Guide)
+* [User Guide](User-Guide)
 
-* [Development Guide](wiki/Development-Guide)
+* [Development Guide](Development-Guide)
