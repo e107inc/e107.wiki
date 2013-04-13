@@ -7,7 +7,7 @@ e107 v2.x follows the [bootstrap standard](http://twitter.github.com/bootstrap/b
 As a quick reference: 
 * **<input class='button'** should become **<input class='btn button'**
 * **<table class='fborder'** should become **<table class='table fborder'**
-* Html `<table>` which use the class 'fcaption' on `<td>`, change the `<td>` to `<th>`. Also `class='forumheader3'` is obsolete and can be removed. 
+* Html `<table>` which use the class 'fcaption' on `<td>`, change the `<td>` to `<th>`. Also using `class='forumheader3'` in the *admin area* is obsolete and can be removed. 
 
 ### Templates
 e107 v2.x uses a new template loading system. 
