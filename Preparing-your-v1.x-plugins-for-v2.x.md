@@ -7,7 +7,7 @@ e107 v2.x follows the [bootstrap standard](http://twitter.github.com/bootstrap/b
 As a quick reference: 
 * **<input class='button'** should become **<input class='btn button'**
 * **<table class='fborder'** should become **<table class='table fborder'**
-* Html `<table>` which use the class 'fcaption' on `<td>`, change the `<td>` to `<th>`
+* Html `<table>` which use the class 'fcaption' on `<td>`, change the `<td>` to `<th>`. Also `class='forumheader3'` is obsolete and can be removed. 
 
 ### Templates
 e107 v2.x uses a new template loading system. 
@@ -34,7 +34,6 @@ The advantages of using the new admin system are numerous - including, but not l
 * Easily add batch delete, copy, featurebox creation, sitelink creation, userclass modification, etc. etc. 
 * Easily add inline editing to your data. 
 * Easily add tabs to keep your plugin's admin-area well organized. 
-
 
 
 
