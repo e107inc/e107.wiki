@@ -309,8 +309,8 @@ To load a language file from the current theme's directory:
 
 To load a language file from a plugin folder:
       
-      e107::lan('gallery'); // loads e107_plugins/gallery/languages/English_front.php (when English is selected)
-      e107::lan('gallery',true); // loads e107_plugins/gallery/languages/English_admin.php (when English is selected)
+      e107::lan('gallery'); // loads e107_plugins/gallery/languages/English/English_front.php (when English is selected)
+      e107::lan('gallery',true); // loads e107_plugins/gallery/languages/English/English_admin.php (when English is selected)
 
 ### Defining Language Terms aka 'LANS'
 
