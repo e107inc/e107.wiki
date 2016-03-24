@@ -10,4 +10,4 @@ e107 v2.x
   * Tools
   * Misc
 
-* [Development Guide](https://github.com/e107inc/e107/wiki/Development-Guide)
+
