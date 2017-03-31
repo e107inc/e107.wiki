@@ -1,11 +1,3 @@
----
-title: Users
-permalink: /Users/
----
-
-User Management
----------------
-
 This page shows a list of your registered members. You can update their settings, give them administrator status and set their user class among other things.
 
 The sort order can be changed by clicking on the column heading. The displayed columns can be changed by clicking on 'Edit Display Options', selecting the required columns, then clicking on 'Search/Refresh'
