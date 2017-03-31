@@ -1,0 +1,1 @@
+This plugin will link specified words with a defined link and/or tooltip
