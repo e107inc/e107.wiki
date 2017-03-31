@@ -10,4 +10,4 @@ e107 v2.x
   * Tools
   * Misc
 
-
+* [Plugins](https://github.com/e107inc/e107/wiki/Plugins)
