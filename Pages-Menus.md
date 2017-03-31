@@ -1,9 +1,6 @@
----
-title: Custom Menus Pages
-permalink: /Custom_Menus_Pages/
----
 
-Custom Menus/Pages
+
+Custom Pages/Menus
 ------------------
 
 '''Admin Area » Content » Custom Menus/Pages '''
