@@ -1,5 +1,3 @@
-## Plugins
-
 * [Banners](https://github.com/e107inc/e107/wiki/Plugin:-Banners)
 * [Chatbox](https://github.com/e107inc/e107/wiki/Plugin:-Chatbox)
 * [Content Management](https://github.com/e107inc/e107/wiki/Plugin:-Content-Management)
