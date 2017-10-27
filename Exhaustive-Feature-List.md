@@ -9,6 +9,7 @@
 * FontAwesome glyph browser and integration
 * Youtube integrated search and rendering support 
 * Customizable Admin Dashboard
+* Ranking/Like system for News/Blogs, Pages, Downloads, etc. 
 
 # Content
 * Emoticons
