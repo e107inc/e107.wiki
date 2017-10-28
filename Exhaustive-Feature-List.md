@@ -27,6 +27,7 @@
 * User Approval/Moderation
 * User Blacklists and Whitelists
 * User Comments
+* User Ranks
 * User Polls
 * User Private Messaging
 * Members-Only website mode
