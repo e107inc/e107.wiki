@@ -23,7 +23,9 @@
 # Users
 * User Registration by email or Social Login (Facebook, Twitter, Google etc.)
 * User Groups/Classes
+* User Approval/Moderation
 * User Comments
+* User Polls
 * Members-Only website mode
 
 # Tools
