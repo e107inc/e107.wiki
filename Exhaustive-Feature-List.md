@@ -14,12 +14,23 @@
 
 # Content
 * Emoticons
-* Static Pages with connected Menus/Blocks
+* Static Pages 
+   * Linked with Menus/Panels/Blocks
+   * Pages Admin Form can be customized with additional fields. 
 * News/Blog
+   * News Carousel Menu/Panel
+   * News Category List Menu/Panel
+   * News Archive Menu/Panel
+   * New Categories Menu/Panel
+   * News Grid Menu/Panel ("Magazine-style layout") 
 * Gallery/Portfolio system
 * Discussion Forum
 * File Download database and management
-
+   * Download Categories
+   * Download Mirrors
+   * Download Logs
+   * Download Limits
+  
 
 # Users
 * User Registration by email or Social Login (Facebook, Twitter, Google etc.)
