@@ -14,6 +14,8 @@
 
 # Content
 * Emoticons
+   * Emoticon Packs
+   * Customizable Emoticon symbols.
 * Static Pages 
    * Linked with Menus/Panels/Blocks
    * Pages Admin Form can be customized with additional fields. 
@@ -24,7 +26,11 @@
    * New Categories Menu/Panel
    * News Grid Menu/Panel ("Magazine-style layout") 
 * Gallery/Portfolio system
+   * Slideshow (carousel) Menu/Panel
 * Discussion Forum
+   * Attachments
+   * Polls
+   * New Forum Posts Menu/Panel
 * File Download database and management
    * Download Categories
    * Download Mirrors
@@ -45,6 +51,8 @@
 
 # Tools
 * Media Manager
+   * Drag-n-drop Media Import
+   * Batch Import via FTP
 * Menu/Panel Manager
 * Plugin Manager
 * Theme Manager
