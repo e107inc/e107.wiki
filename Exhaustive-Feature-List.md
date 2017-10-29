@@ -52,7 +52,7 @@
     * PHP Fusion
     * PHP Nuke
     * RSS Feeds
-    * SMF v2.x (Simple Machines Forum)
+    * Simple Machines Forum (SMF)
     * Wordpress
     * Xoops
 
