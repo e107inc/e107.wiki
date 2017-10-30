@@ -53,7 +53,15 @@
 * Members-Only website mode
 
 # Tools
-# Database
+* Languages
+  * Install Additional Languages (from online)
+  * Verify/Edit Language files. 
+  * Set the admin area language
+  * Use subdomains to switch languages
+  * Use regular domain to switch languages
+  
+* Database
+   * Backup Database
    * Import Database
    * Export Database
    * Verify Database
@@ -61,8 +69,15 @@
    * Drag-n-drop Media Import
    * Batch Import via FTP
 * Menu/Panel Manager
+   * Add/Remove/Configure Menus/Panels
+   * Set Menu/Panel visibility based on Userclass or URLs
 * Plugin Manager
+   * Install/Update/Remove Plugins
+   * Browse/Search for new plugins
 * Theme Manager
+   * Install/Update/Remove Themes
+   * Browse/Search for new themes
+   * Configure Theme layout to use based on URL
 * Cron Jobs/Scheduling
    * Database Backups
    * Github Sync (for developers)
