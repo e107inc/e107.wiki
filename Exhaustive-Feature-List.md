@@ -1,12 +1,24 @@
 # System
-* Caching of Content, Javascript/CSS 
-* Search Engine Friend (SEF) URLs (customizable)
+* Caching
+   * Javascript/CSS 
+   * Content
+   * System Preferences
+   * Images
+* Search Engine Friendly (SEF) URLs
+  * Multiple Configurations available
+  * Use different words for each languages
 * Mass-Mailing to users/user-groups
-* RSS and Atom Feeds of News, Pages, Downloads, Forum Posts etc. 
+  * Email Template Preview
+  * Embedded Images in emails 
+* RSS and Atom Feeds
+  * News Feed
+  * Downloads Feed
+  * Forum Posts Feed. 
+  * Any more...
 * Search whole website or specific parts of it. 
 * Maintenance/Offline/Closed website mode. (or for only a specific group of users)
 * Notification System - receive emails when events occur on your site. 
-* FontAwesome glyph browser and integration
+
 * Youtube integrated search and rendering support 
 * Customizable Admin Dashboard
 * Ranking/Like system for News/Blogs, Pages, Downloads, etc. 
@@ -66,6 +78,8 @@
    * Export Database
    * Verify Database
 * Media Manager
+   * YouTube Video search/browser
+   * FontAwesome (and other) glyph browser
    * Drag-n-drop Media Import
    * Batch Import via FTP
 * Menu/Panel Manager
