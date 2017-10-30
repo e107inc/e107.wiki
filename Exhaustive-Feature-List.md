@@ -6,7 +6,7 @@
    * Images
 * Search Engine Friendly (SEF) URLs
   * Multiple Configurations available
-  * Use different words for each languages
+  * Use different words for each language
 * Mass-Mailing to users/user-groups
   * Email Template Preview
   * Embedded Images in emails 
@@ -14,7 +14,7 @@
   * News Feed
   * Downloads Feed
   * Forum Posts Feed. 
-  * Any more...
+  * (and more...)
 * Search whole website or specific parts of it. 
 * Maintenance/Offline/Closed website mode. (or for only a specific group of users)
 * Notification System - receive emails when events occur on your site. 
