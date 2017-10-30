@@ -53,6 +53,10 @@
 * Members-Only website mode
 
 # Tools
+# Database
+   * Import Database
+   * Export Database
+   * Verify Database
 * Media Manager
    * Drag-n-drop Media Import
    * Batch Import via FTP
@@ -60,6 +64,9 @@
 * Plugin Manager
 * Theme Manager
 * Cron Jobs/Scheduling
+   * Database Backups
+   * Github Sync (for developers)
+   * Mass Mailing (newsletters)
 * Searchable System logs (all admin changes)
 * Import/Migration Tool. 
     Import data from the following systems: 
