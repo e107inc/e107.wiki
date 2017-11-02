@@ -1,4 +1,4 @@
-# System
+### System
 * Caching
    * Javascript/CSS 
    * Content
@@ -24,7 +24,7 @@
 * Ranking/Like system for News/Blogs, Pages, Downloads, etc. 
 * Error pages (customizable)
 
-# Content
+### Content
 * Comments Engine
    * Internal
    * Facebook
@@ -53,7 +53,7 @@
    * Download Limits
   
 
-# Users
+### Users
 * User Registration by email or Social Login (Facebook, Twitter, Google etc.)
 * User Groups/Classes
 * User Approval/Moderation
@@ -64,7 +64,7 @@
 * User Private Messaging
 * Members-Only website mode
 
-# Tools
+### Tools
 * Languages
   * Install Additional Languages (from online)
   * Verify/Edit Language files. 
@@ -115,7 +115,7 @@
     * Xoops
 
 
-# For Developers
+### For Developers
 * Plugin Builder
 * Form API
 * Admin-ui API
