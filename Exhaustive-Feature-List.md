@@ -1,25 +1,8 @@
-### System
-* Caching
-   * Javascript/CSS 
-   * Content
-   * System Preferences
-   * Images
-* Mass-Mailing to users/user-groups
-  * Email Template Preview
-  * Embedded Images in emails 
-* RSS and Atom Feeds
-  * News Feed
-  * Downloads Feed
-  * Forum Posts Feed. 
-  * (and more...)
-* Search whole website or specific parts of it. 
-* Maintenance/Offline/Closed website mode. (or for only a specific group of users)
-* Notification System - receive emails when events occur on your site. 
-
-* Youtube integrated search and rendering support 
-* Customizable Admin Dashboard
-* Ranking/Like system for News/Blogs, Pages, Downloads, etc. 
-* Error pages (customizable)
+### Speed and Performance
+* Configurable Content Delivery Network (multiple data centers) options for static content and improved network availability
+* Caching 
+* Quick optimized(compressed) site rendering and serve options
+* Responsive design for mobile devices
 
 ### SEO Features
 * Valid and semantic HTML5, CSS3
@@ -28,12 +11,6 @@
 * Search Engine Crawler ping utilities (during content publishing)
 * XML Sitemap creator
 * Meta Content (Tags) generation tools
-
-### Designed for Speed and Performance
-* Configurable Content Delivery Network (multiple data centers) options for static content and improved network availability
-* Caching 
-* Quick optimized(compressed) site rendering and serve options
-* Responsive design for mobile devices
 
 ### Content
 * Comments Engine
@@ -125,6 +102,28 @@
     * Wordpress
     * Xoops
 
+### System
+* Caching
+   * Javascript/CSS 
+   * Content
+   * System Preferences
+   * Images
+* Mass-Mailing to users/user-groups
+  * Email Template Preview
+  * Embedded Images in emails 
+* RSS and Atom Feeds
+  * News Feed
+  * Downloads Feed
+  * Forum Posts Feed. 
+  * (and more...)
+* Search whole website or specific parts of it. 
+* Maintenance/Offline/Closed website mode. (or for only a specific group of users)
+* Notification System - receive emails when events occur on your site. 
+
+* Youtube integrated search and rendering support 
+* Customizable Admin Dashboard
+* Ranking/Like system for News/Blogs, Pages, Downloads, etc. 
+* Error pages (customizable)
 
 ### For Developers
 * Plugin Builder
