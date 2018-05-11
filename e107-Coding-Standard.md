@@ -380,4 +380,4 @@ Note and use the class-based structure introduced in v2.0 - with this it should 
 Parameter standards (see eHelper::scParams() and eHelper::scDualParams() )
 
 ## Recommended Code Editors
-We recommend [Aptana Studio](http://www.aptana.com/products/studio3) as an editor. We may release e107-specific code-assistance in future. 
+We recommend using PHPStorm by Jetbrains
