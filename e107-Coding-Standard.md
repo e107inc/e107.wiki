@@ -81,6 +81,7 @@ class myplugin_shortcodes extends e_shortcode
     }
 }
 ``` 
+Admin-ui example: 
 
 ```
 class news_form_ui extends e_admin_form_ui
